@@ -1,0 +1,30 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# LLM & Agents
+anthropic>=0.40.0
+langgraph>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-core>=0.3.0
+
+# Integrations
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.0.0
+tavily-python>=0.5.0
+resend>=2.0.0
+
+# Database
+supabase>=2.0.0
+
+# Deployment
+modal>=0.64.0
+
+# UI
+streamlit>=1.38.0
+
+# Dev
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
